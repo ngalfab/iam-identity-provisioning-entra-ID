@@ -11,10 +11,10 @@ resource "azuread_group" "engineering" {
 
 # Tier 2: Admin Security Group (Role Assignable)
 resource "azuread_group" "cloud_admins" {
-  display_name             = "IAM-Grp-CloudAdmins-${var.environment}"
-  security_enabled         = true
+  display_name     = "IAM-Grp-CloudAdmins-${var.environment}"
+  security_enabled = true
   #is_assignable_to_role   = true # Allows directory roles to be attached to this group
-  description              = "Privileged cloud operators managed via GitOps"
+  description = "Privileged cloud operators managed via GitOps"
 }
 
 # -----------------------------------------------------------------------------

@@ -4,7 +4,7 @@
 
 resource "azuread_application" "backend_api" {
   display_name = "app-backend-api-${var.environment}"
-  
+
   web {
     implicit_grant {
       access_token_issuance_enabled = false
