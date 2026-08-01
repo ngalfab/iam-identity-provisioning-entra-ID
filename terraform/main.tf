@@ -13,12 +13,12 @@ terraform {
 
 
   # Replace with your actual Azure Blob Storage backend for Terraform state
-   backend "azurerm" {
-     resource_group_name  = "rg-terraform-state"
-     storage_account_name = "sttfstateiam"
-     container_name       = "tfstate"
-     key                  = "iam.entra.tfstate"
-   }
+   #backend "azurerm" {
+     #resource_group_name  = "rg-terraform-state"
+    # storage_account_name = "sttfstateiam"
+   #  container_name       = "tfstate"
+   #  key                  = "iam.entra.tfstate"
+  # }
 }
 
 provider "azuread" {
